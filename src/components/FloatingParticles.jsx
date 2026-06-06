@@ -1,11 +1,11 @@
-import Particles from "react-tsparticles";
-import { loadFull } from "tsparticles";
+import Particles from "@tsparticles/react"
+import { loadAll } from "@tsparticles/all"
 import { useCallback } from "react";
 
 export default function FloatingParticles() {
 
   const particlesInit = useCallback(async (engine) => {
-    await loadFull(engine);
+    await loadAll(engine);
   }, []);
 
   return (
